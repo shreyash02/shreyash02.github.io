@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shreyas Panduranga</title>
+  <meta name="description" content="Shreyas Panduranga: projects and work.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --muted: #59636e;
+      --border: #d1d9e0;
+      --link: #0969da;
+      --chip: #f6f8fa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --muted: #9198a1;
+        --border: #3d444d;
+        --link: #4493f8;
+        --chip: #151b23;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header { display: flex; gap: 20px; align-items: center; margin-bottom: 40px; }
+    header img { width: 88px; height: 88px; border-radius: 50%; border: 1px solid var(--border); }
+    h1 { font-size: 28px; line-height: 1.25; margin: 0; font-weight: 600; }
+    .bio { color: var(--muted); margin: 4px 0 8px; }
+    .links { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; }
+
+    h2 {
+      display: flex; justify-content: space-between; align-items: baseline;
+      font-size: 20px; font-weight: 600; margin: 40px 0 0;
+      padding-bottom: 8px; border-bottom: 1px solid var(--border);
+    }
+    ul.work { list-style: none; margin: 0; padding: 0; }
+    ul.work li { padding: 16px 0; border-bottom: 1px solid var(--border); }
+    .row { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+    .title { font-weight: 600; }
+    .year { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .desc { color: var(--muted); margin: 4px 0 8px; font-size: 15px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tags span {
+      font-size: 12px; padding: 1px 8px; border-radius: 999px;
+      background: var(--chip); border: 1px solid var(--border); color: var(--muted);
+    }
+    .shot {
+      display: block; width: 100%; margin-top: 12px;
+      border: 1px solid var(--border); border-radius: 8px;
+    }
+    footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <img src="https://github.com/shreyash02.png" alt="">
+    <div>
+      <h1>Shreyas Panduranga</h1>
+      <p class="bio">Backend engineer who has built APIs, microservices and distributed systems at Postman, HackerEarth, Nutanix, Broadcom and Intel. Bangalore, India.</p>
+      <div class="links">
+        <a href="https://github.com/shreyash02">GitHub</a>
+        <a href="https://www.linkedin.com/in/shreyaspanduranga/">LinkedIn</a>
+        <a href="mailto:shreyash02@gmail.com">Email</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Experience: copy one <li> block per role. Most recent first. -->
+  <h2>Experience</h2>
+  <ul class="work">
+    <li>
+      <div class="row">
+        <span class="title">Senior Engineer · <a href="https://www.postman.com">Postman</a></span>
+        <span class="year">2021 – 2025</span>
+      </div>
+      <p class="desc">Led the design of the load generation engine for Postman&rsquo;s API Performance Testing product, which simulates 500 virtual users at 1,500 requests per second from one machine. Split Performance Testing out of API Monitoring into its own service and database with near-zero downtime, built an internal event platform on Kafka, and worked on the launch of Uptime Monitoring.</p>
+      <div class="tags"><span>Node.js</span><span>SailsJS</span><span>MySQL</span><span>Redis</span><span>Kafka</span><span>AWS</span></div>
+    </li>
+    <li>
+      <div class="row">
+        <span class="title">Senior Software Engineer · <a href="https://www.hackerearth.com">HackerEarth</a></span>
+        <span class="year">2018 – 2021</span>
+      </div>
+      <p class="desc">Scaled the code execution engine that compiles and runs every submission on the platform. Built data science and full-stack assessments for HackerEarth Recruit, including isolated cloud environments for each candidate, and a pipeline that measures code quality.</p>
+      <div class="tags"><span>Python</span><span>Django</span><span>RabbitMQ</span><span>AWS</span></div>
+    </li>
+    <li>
+      <div class="row">
+        <span class="title">Member of Technical Staff · <a href="https://www.nutanix.com">Nutanix</a></span>
+        <span class="year">2015 – 2018</span>
+      </div>
+      <p class="desc">Built a test automation framework used across engineering teams to set up, run and check tests against the Nutanix hyperconverged infrastructure stack.</p>
+      <div class="tags"><span>Python</span></div>
+    </li>
+    <li>
+      <div class="row">
+        <span class="title">Software Engineer · <a href="https://www.broadcom.com">Broadcom</a></span>
+        <span class="year">2013 – 2015</span>
+      </div>
+      <p class="desc">Worked on the compiler and SDK for a deep packet inspection chip, turning packet-matching rules into a form the hardware could run at line rate.</p>
+      <div class="tags"><span>C/C++</span><span>Python</span></div>
+    </li>
+    <li>
+      <div class="row">
+        <span class="title">Software Development Engineer · <a href="https://www.intel.com">Intel</a></span>
+        <span class="year">2011 – 2013</span>
+      </div>
+      <p class="desc">Built REST APIs for a server management platform covering thermal monitoring, virtualization and storage.</p>
+      <div class="tags"><span>Ruby on Rails</span></div>
+    </li>
+  </ul>
+
+  <!-- Products: copy one <li> block per product.
+       Screenshots: put img/<name>.png next to this file. A missing image is hidden. -->
+  <h2>Products <span class="year">2026</span></h2>
+  <ul class="work">
+    <li>
+      <div class="row">
+        <a class="title" href="https://getfoundry.fly.dev">Foundry</a>
+        <span class="year">Live</span>
+      </div>
+      <p class="desc">Takes a product idea from problem statement to solution directions, a PRD, an engineering spec and phased implementation tasks, with AI drafting each step and refining it from your feedback. An MCP server lets Claude Code pick up the tasks, build them and update their status.</p>
+      <div class="tags"><span>Fastify</span><span>BullMQ</span><span>PostgreSQL</span><span>MCP</span></div>
+      <img class="shot" src="img/foundry.png" alt="Foundry screenshot" loading="lazy" onerror="this.remove()">
+    </li>
+    <li>
+      <div class="row">
+        <a class="title" href="https://snackmap.in">SnackMap</a>
+        <span class="year">Live</span>
+      </div>
+      <p class="desc">Find street food vendors near you, in real time. Customers see who&rsquo;s open nearby, browse menus, order by scanning a QR code and track the order until it&rsquo;s ready. Vendors get a full toolkit without a shop, POS or app download: go live on the map, manage menus with photos and add-ons, run an order queue, take UPI or cash, track sales, add staff and reward regular customers. Built for India, in five languages.</p>
+      <div class="tags"><span>Next.js</span><span>PostgreSQL</span><span>PostGIS</span><span>Mapbox</span></div>
+      <img class="shot" src="img/snackmap.png" alt="SnackMap screenshot" loading="lazy" onerror="this.remove()">
+    </li>
+    <li>
+      <div class="row">
+        <a class="title" href="https://mosaic-autumn-snow-9557.fly.dev/">Mosaic</a>
+        <span class="year">Live</span>
+      </div>
+      <p class="desc">Collect what people really think, and let AI show you what it means. A privacy-first platform with three parts: <em>Conversations</em> (ask a group questions and get themes and suggested actions), <em>Spaces</em> (gather ideas that AI clusters into themes) and <em>Journals</em> (personal entries with mood and recurring patterns tracked over time). Works for teams, classrooms and communities.</p>
+      <div class="tags"><span>FastAPI</span><span>PostgreSQL</span><span>Embeddings</span><span>Claude</span></div>
+      <img class="shot" src="img/mosaic.png" alt="Mosaic screenshot" loading="lazy" onerror="this.remove()">
+    </li>
+    <li>
+      <div class="row">
+        <a class="title" href="https://jampackd.in">Jampackd</a>
+        <span class="year">Live</span>
+      </div>
+      <p class="desc">Where music happens: a community for musicians to share samples, find collaborators by instrument and genre, manage their calendars and organise jam sessions.</p>
+      <div class="tags"><span>Fastify</span><span>SQLite</span></div>
+      <img class="shot" src="img/jampackd.png" alt="Jampackd screenshot" loading="lazy" onerror="this.remove()">
+    </li>
+  </ul>
+
+  <h2>Education</h2>
+  <ul class="work">
+    <li>
+      <div class="row">
+        <span class="title">M.Tech, Networking and Internet Engineering · Sri Jayachamarajendra College of Engineering, Mysore</span>
+        <span class="year">2009 – 2011</span>
+      </div>
+    </li>
+    <li>
+      <div class="row">
+        <span class="title">B.E., Computer Science · Vidyavardhaka College of Engineering, Mysore</span>
+        <span class="year">2005 – 2009</span>
+      </div>
+    </li>
+  </ul>
+
+  <footer>© 2026 Shreyas Panduranga</footer>
+
+</main>
+</body>
+</html>
